@@ -11,7 +11,7 @@ Windows Python 3.12 environment for **offline** FastAPI, AI/ML, and OCR developm
 - EasyOCR English models under `vendor/easyocr_models`
 - DistilBERT sentiment model under `vendor/hf_models`
 
-GitHub blocks files over 100MB, so the offline zip is split under `dist/`.
+GitHub blocks files over 100MB, so the offline zip is split under `offline-zip/`.
 
 ## Restore the zip (after clone)
 
